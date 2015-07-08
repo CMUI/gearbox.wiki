@@ -1,4 +1,4 @@
 * API Documentation (Zh)
 
-    * [action](https://github.com/CMUI/gearbox/issues/1)
-    * [template](https://github.com/CMUI/gearbox/issues/2)
+	* [`_.action`](https://github.com/CMUI/gearbox/issues/1)
+	* [`_.template`](https://github.com/CMUI/gearbox/issues/2)
