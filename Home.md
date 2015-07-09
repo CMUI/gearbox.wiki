@@ -1,6 +1,6 @@
 * API Documentation (Zh)
 
-	* `_.str`
+	* [`_.str`](https://github.com/CMUI/gearbox/issues/4)
 	* `_.ua`
 	* `_.url`
 	* [`_.dom`](https://github.com/CMUI/gearbox/issues/3)
